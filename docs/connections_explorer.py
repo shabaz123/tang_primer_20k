@@ -1,27 +1,27 @@
 #!/usr/bin/env python3
-"""GW2A-18 / PG256 ball-map studio.
+"""GW2A-18 / PG256 / Tang Primer 20k Connections Explorer.
 
 Run with Python 3.9+ (no pip dependencies):
-    python gw2a18_pg256.py
+    python connections_explorer.py
 
 The GUI needs Tkinter, included with most Python installers. On Linux, use
 your distribution's python3-tk package if Tkinter is unavailable.
 
 Optional headless export (Tkinter not needed):
-    python gw2a18_pg256.py --export ballmap.svg
-    python gw2a18_pg256.py --list-themes
-    python gw2a18_pg256.py --theme "Resistor Classic" --export classic.svg
-    python gw2a18_pg256.py --preset my_palette.json --export custom.svg
+    python connections_explorer.py --export ballmap.svg
+    python connections_explorer.py --list-themes
+    python connections_explorer.py --theme "Resistor Classic" --export classic.svg
+    python connections_explorer.py --preset my_palette.json --export custom.svg
 
-Data source: attached Gowin UG110-1.7.3E_GW2A-18 Pinout.xlsx,
+Data source: Gowin UG110-1.7.3E_GW2A-18 Pinout.xlsx,
 "Pin List" worksheet, PG256 column (NOT PG256S/C/E/CF/SF).
 The embedded table includes all 256 balls. Coordinates are displayed in the
 same order as the supplied diagram; no top/bottom-view assumption is made.
 Preview and SVG export use the same drawing model.
 Tang Primer mode uses the attached Sipeed SOM schematic, revision 1.2.
-    python gw2a18_pg256.py --view tang --export tang.svg
-    python gw2a18_pg256.py --export-board-csv tang.csv
-    python gw2a18_pg256.py --export-edge-csv edge.csv
+    python connections_explorer.py --view tang --export tang.svg
+    python connections_explorer.py --export-board-csv tang.csv
+    python connections_explorer.py --export-edge-csv edge.csv
 """
 
 from __future__ import annotations
