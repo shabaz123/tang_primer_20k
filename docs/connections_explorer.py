@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GW2A-18 / PG256 / Tang Primer 20k Connections Explorer.
+"""GW2A-18 / PG256 / Tang Primer 20k Connections Explorer. Rev 1.0
 
 Run with Python 3.9+ (no pip dependencies):
     python connections_explorer.py
