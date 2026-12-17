@@ -1,0 +1,257 @@
+﻿FPGA ball,FPGA pin name,I/O bank,Default VCCIO,SO-DIMM contact,Connection status,Onboard purpose,FPGA net (# = active low),Edge net (# = active low),Notes
+A1,VCC,,,,Non-I/O,Power,+1V0,,Core supply rail; not an I/O.
+A2,IOB13B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+A3,IOB4A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A12,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+A4,IOB2A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A1,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+A5,IOB7A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A8,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+A6,IOR26B/TDI,2,3.3 V,153,Edge + onboard connection,JTAG header,JTAG_TDI,A6_IOR26B_JTAG_TDI,Shared with J1 JTAG/UART header through RN1 (33 Ω).
+A7,IOR26A/TCK,2,3.3 V,149,Edge + onboard connection,JTAG header,JTAG_TCK,A7_IOR26A_JTAG_TCK,Shared with J1 JTAG/UART header through RN1 (33 Ω). JTAG_TCK also has R45 (4.7 kΩ) to GND.
+A8,IOL29B/GCLKC_6,6,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+A9,IOL27A/GCLKT_7,7,3.3 V*,148,Edge only,Edge only,A9_IOL27A,A9_IOL27A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+A10,IOL33B,6,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+A11,IOL15A,7,3.3 V*,131,Edge only,Edge only,A11_IOL15A,A11_IOL15A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+A12,IOL13B,7,3.3 V*,123,Edge only,Edge only,A12_IOL13B,A12_IOL13B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+A13,IOR32A/READY,3,3.3 V,98,Edge + onboard connection,Configuration pull-up,A13_IOR32A_READY,A13_IOR32A_READY,Configuration signal with 4.7 kΩ pull-up to +3.3 V (R37/R38/R39).
+A14,IOL8B/LPLL1_C_fb,7,3.3 V*,113,Edge only,Edge only,A14_IOL8B,A14_IOL8B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+A15,IOL2B,7,3.3 V*,107,Edge only,Edge only,A15_IOL2B,A15_IOL2B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+A16,VCC,,,,Non-I/O,Power,+1V0,,Core supply rail; not an I/O.
+B1,IOB8A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A6,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+B2,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+B3,IOB13A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ7,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+B4,IOB4B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+B5,IOL47B/LPLL2_C_fb,6,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+B6,IOB7B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+B7,IOL40A,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A11,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+B8,IOR25B/TMS,2,3.3 V,143,Edge + onboard connection,JTAG header,JTAG_TMS,B8_IOR25B_JTAG_TMS,Shared with J1 JTAG/UART header through RN1 (33 Ω).
+B9,IOL33A,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_RST#,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+B10,IOR31B/RECONFIG_N,3,3.3 V,96,Edge + onboard connection,Configuration pull-up,B10_IOR31B_RECFG#,B10_IOR31B_RECFG#,Configuration signal with 4.7 kΩ pull-up to +3.3 V (R37/R38/R39).
+B11,IOL13A,7,3.3 V*,129,Edge only,Edge only,B11_IOL13A,B11_IOL13A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+B12,IOL7B/LPLL1_C_in,7,3.3 V*,121,Edge only,Edge only,B12_IOL7B,B12_IOL7B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+B13,IOL8A/LPLL1_T_fb,7,3.3 V*,115,Edge only,Edge only,B13_IOL8A,B13_IOL8A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+B14,IOL2A,7,3.3 V*,109,Edge only,Edge only,B14_IOL2A,B14_IOL2A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+B15,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+B16,IOR30B/MODE1,3,3.3 V,,Onboard only,Boot mode pull-down,B16_MODE1,,Boot mode strap; 4.7 kΩ pull-down to GND (R28/R29/R31).
+C1,IOB14A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ5,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+C2,IOB8B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+C3,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+C4,IOL47A/LPLL2_T_fb,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A4,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+C5,IOB2B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+C6,IOR25A/TDO,2,3.3 V,147,Edge + onboard connection,JTAG header,JTAG_TDO,C6_IOR25A_JTAG_TDO,Shared with J1 JTAG/UART header through RN1 (33 Ω).
+C7,IOL40B,6,1.5 V,157,Edge only,Edge only,C7_IOL40B_1V5,C7_IOL40B_1V5,No other external SOM component shown on this I/O net.
+C8,IOL29A/GCLKT_6,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A13,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+C9,IOL27B/GCLKC_7,7,3.3 V*,146,Edge only,Edge only,C9_IOL27B,C9_IOL27B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+C10,IOR39A/SCLK,3,3.3 V,135,Edge only,Edge only,C10_IOR39A,C10_IOR39A,No other external SOM component shown on this I/O net.
+C11,IOL15B,7,3.3 V*,125,Edge only,Edge only,C11_IOL15B,C11_IOL15B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+C12,IOL7A/LPLL1_T_in,7,3.3 V*,119,Edge only,Edge only,C12_IOL7A,C12_IOL7A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+C13,IOR32B/DONE,3,3.3 V,136,Edge + onboard connection,Configuration pull-up,C13_IOR32B_DONE#,C13_IOR32B_DONE#,Configuration signal with 4.7 kΩ pull-up to +3.3 V (R37/R38/R39).
+C14,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+C15,IOR31A/MODE2,3,3.3 V,,Onboard only,Boot mode pull-down,C15_MODE2,,Boot mode strap; 4.7 kΩ pull-down to GND (R28/R29/R31).
+C16,IOT5A,0,3.3 V*,,Onboard only,SPI LCD,C16_IOT5A_LCD_CS#,,Connected to SPI LCD connector J3 or its backlight-control circuit. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+D1,IOB9B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+D2,IOB14B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+D3,IOB9A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_BA1,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+D4,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+D5,VCCIO6,,,,Non-I/O,Power,+1V5,,"Bank 6 supply, 1.5 V as drawn; not an I/O."
+D6,IOB3A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A2,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+D7,IOL53B,6,1.5 V,159,Edge only,Edge only,D7_IOL53B_1V5,D7_IOL53B_1V5,No other external SOM component shown on this I/O net.
+D8,IOL38A,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A7,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+D9,IOL35B,6,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+D10,IOL17A,7,3.3 V*,182,Edge only,Edge only,D10_IOL17A,D10_IOL17A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+D11,IOL22A,7,3.3 V*,180,Edge only,Edge only,D11_IOL22A,D11_IOL22A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+D12,VCCIO7,,,,Non-I/O,Power,VCCO7,,"Bank 7 supply, 3.3 V* as drawn; not an I/O."
+D13,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+D14,IOT44A,1,3.3 V*,103,Edge only,Edge only,LVDS_IOT44_P,LVDS_IOT44_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+D15,IOT5B,0,3.3 V*,,Onboard only,microSD / SDIO,D15_IOR5B_SDIO_DET,,Connected to microSD socket J2 and associated resistors. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+D16,IOT4A,0,3.3 V*,140,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX1_P,LVDS_TX1_P,"Optional LVDS termination resistor R40, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+E1,IOB16A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ6,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+E2,IOB12A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ4,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+E3,IOB12B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+E4,VCCIO5,,,,Non-I/O,Power,+1V5,,"Bank 5 supply, 1.5 V as drawn; not an I/O."
+E5,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+E6,IOL53A,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A5,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+E7,IOB3B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+E8,IOL45B/LPLL2_C_in,6,1.5 V,160,Edge only,Edge only,E8_IOL45B_1V5,E8_IOL45B_1V5,No other external SOM component shown on this I/O net.
+E9,IOL38B,6,1.5 V,158,Edge only,Edge only,E9_IOL38B_1V5,E9_IOL38B_1V5,No other external SOM component shown on this I/O net.
+E10,IOL17B,7,3.3 V*,186,Edge only,Edge only,E10_IOL17B,E10_IOL17B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+E11,IOL31B,6,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+E12,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+E13,VCCIO0,,,,Non-I/O,Power,VCCO0&1,,"Bank 0 supply, 3.3 V* as drawn; not an I/O."
+E14,IOT4B,0,3.3 V*,142,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX1_N,LVDS_TX1_N,"Optional LVDS termination resistor R40, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+E15,IOT44B,1,3.3 V*,101,Edge only,Edge only,LVDS_IOT44_N,LVDS_IOT44_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+E16,IOT6A,0,3.3 V*,130,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX2_P,LVDS_TX2_P,"Optional LVDS termination resistor R41, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+F1,IOB19B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+F2,IOB16B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+F3,IOB19A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ3,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+F4,IOB18A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ2,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+F5,IOB22A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ1,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+F6,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+F7,IOL45A/LPLL2_T_in,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A0,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+F8,IOL35A,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A3,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+F9,IOL31A,6,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A9,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+F10,IOL11A,7,3.3 V*,176,Edge only,Edge only,F10_IOL11A,F10_IOL11A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+F11,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+F12,IOT12A,0,3.3 V*,,Onboard only,SPI LCD,F12_IOT12A_LCD_SCL,,Connected to SPI LCD connector J3 or its backlight-control circuit. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+F13,IOT8A,0,3.3 V*,77,Edge only,Edge only,LVDS_IOT8_P,LVDS_IOT8_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+F14,IOT9A,0,3.3 V*,95,Edge only,Edge only,F14_IOT9A,F14_IOT9A,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+F15,IOT6B,0,3.3 V*,132,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX2_N,LVDS_TX2_N,"Optional LVDS termination resistor R41, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+F16,IOT9B,0,3.3 V*,97,Edge only,Edge only,F16_IOT9B,F16_IOT9B,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+G1,IOB24A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_LDM,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+G2,IOB21A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQSL_P,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+G3,IOB21B,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQSL_N,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+G4,IOB20B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+G5,IOB20A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ0,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+G6,IOB18B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+G7,VCC,,,,Non-I/O,Power,+1V0,,Core supply rail; not an I/O.
+G8,VCCX,,,,Non-I/O,Power,+3V3,,VCCX supply rail; not an I/O.
+G9,VCCIO7,,,,Non-I/O,Power,VCCO7,,"Bank 7 supply, 3.3 V* as drawn; not an I/O."
+G10,VCCPLLL,,,,Non-I/O,Power,VCCPLLL,,Filtered +1.0 V PLL supply; not an I/O.
+G11,IOT14A,0,3.3 V*,92,Edge only,Edge only,LVDS_IOT14_P,LVDS_IOT14_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+G12,IOT8B,0,3.3 V*,79,Edge only,Edge only,LVDS_IOT8_N,LVDS_IOT8_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+G13,IOT12B,0,3.3 V*,,Onboard only,SPI LCD,G13_IOT12B_LCD_RST#,,Connected to SPI LCD connector J3 or its backlight-control circuit. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+G14,IOT13B,0,3.3 V*,89,Edge only,Edge only,G14_IOT13B,G14_IOT13B,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+G15,IOT13A,0,3.3 V*,91,Edge only,Edge only,G15_IOT13A,G15_IOT13A,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+G16,IOT16A,0,3.3 V*,68,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX3_P,LVDS_TX3_P,"Optional LVDS termination resistor R42, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+H1,IOB32B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+H2,IOB24B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+H3,IOB32A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ13,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+H4,IOB26A,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_BA0,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+H5,IOB35A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_BA2,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+H6,IOB22B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+H7,VCCIO5,,,,Non-I/O,Power,+1V5,,"Bank 5 supply, 1.5 V as drawn; not an I/O."
+H8,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+H9,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+H10,VCCIO0,,,,Non-I/O,Power,VCCO0&1,,"Bank 0 supply, 3.3 V* as drawn; not an I/O."
+H11,IOT27A/GCLKT_0,0,3.3 V*,,Onboard only,27 MHz oscillator,H11_IOT27A_OSC_CK,,27 MHz oscillator U10 through R20 (22 Ω). Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+H12,IOT14B,0,3.3 V*,90,Edge only,Edge only,LVDS_IOT14_N,LVDS_IOT14_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+H13,IOT18A,0,3.3 V*,84,Edge only,Edge only,LVDS_IOT18_P,LVDS_IOT18_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+H14,IOT20A,0,3.3 V*,64,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX4_P,LVDS_TX4_P,"Optional LVDS termination resistor R43, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+H15,IOT16B,0,3.3 V*,70,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX3_N,LVDS_TX3_N,"Optional LVDS termination resistor R42, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+H16,IOT20B,0,3.3 V*,62,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX4_N,LVDS_TX4_N,"Optional LVDS termination resistor R43, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+J1,IOB27A/GCLKT_5,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_CK_P,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+J2,IOB34A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_CKEN,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+J3,IOB27B/GCLKC_5,5,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_CK_N,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+J4,IOB35B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+J5,IOB37A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQSU_P,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+J6,IOB26B,5,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+J7,VCCIO4,,,,Non-I/O,Power,+1V5,,"Bank 4 supply, 1.5 V as drawn; not an I/O."
+J8,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+J9,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+J10,VCCIO1,,,,Non-I/O,Power,VCCO0&1,,"Bank 1 supply, 3.3 V* as drawn; not an I/O."
+J11,IOT32A,1,3.3 V*,154,Edge only,Edge only,LVDS_IOT32_P,LVDS_IOT32_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+J12,IOT18B,0,3.3 V*,86,Edge only,Edge only,LVDS_IOT18_N,LVDS_IOT18_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+J13,IOT27B/GCLKC_0,0,3.3 V*,,Onboard only,SPI LCD,J13_IOT27B_LCD_RS,,Connected to SPI LCD connector J3 or its backlight-control circuit. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+J14,IOT22B,0,3.3 V*,85,Edge only,Edge only,LVDS_IOT22_N,LVDS_IOT22_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+J15,IOT24A,0,3.3 V*,58,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX5_P,LVDS_TX5_P,"Optional LVDS termination resistor R44, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+J16,IOT22A,0,3.3 V*,83,Edge only,Edge only,LVDS_IOT22_P,LVDS_IOT22_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+K1,IOB34B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+K2,IOB36B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+K3,IOB36A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_A10,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+K4,IOB39A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ9,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+K5,IOB40A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_UDM,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+K6,IOB37B,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQSU_N,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+K7,VCCPLLR,,,,Non-I/O,Power,VCCPLLR,,Filtered +1.0 V PLL supply; not an I/O.
+K8,VCCIO3,,,,Non-I/O,Power,+3V3,,"Bank 3 supply, 3.3 V as drawn; not an I/O."
+K9,VCCX,,,,Non-I/O,Power,+3V3,,VCCX supply rail; not an I/O.
+K10,VCC,,,,Non-I/O,Power,+1V0,,Core supply rail; not an I/O.
+K11,IOT38A,1,3.3 V*,76,Edge only,Edge only,LVDS_IOT38_P,LVDS_IOT38_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+K12,IOT36B,1,3.3 V*,78,Edge only,Edge only,LVDS_IOT36_N,LVDS_IOT36_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+K13,IOT36A,1,3.3 V*,80,Edge only,Edge only,LVDS_IOT36_P,LVDS_IOT36_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+K14,IOT30A/GCLKT_1,1,3.3 V*,52,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX1_P,LVDS_RX1_P,"Optional LVDS termination resistor R32, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+K15,IOT30B/GCLKC_1,1,3.3 V*,50,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX1_N,LVDS_RX1_N,"Optional LVDS termination resistor R32, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+K16,IOT24B,0,3.3 V*,56,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_TX5_N,LVDS_TX5_N,"Optional LVDS termination resistor R44, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+L1,IOB38A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ11,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+L2,IOB30A/GCLKT_4,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_WE#,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+L3,IOB38B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+L4,IOB40B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+L5,IOB39B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+L6,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+L7,EXTR[2],,,,Non-I/O,External resistor,EXTR,,"R27, 10 kΩ to GND; not an I/O."
+L8,IOR44B,3,3.3 V,200,Edge only,Edge only,LVDS_IOR44_N,LVDS_IOR44_N,No other external SOM component shown on this I/O net.
+L9,IOR40B,3,3.3 V,193,Edge only,Edge only,LVDS_IOR40_N,LVDS_IOR40_N,No other external SOM component shown on this I/O net.
+L10,IOR34B/MCLK/D4,3,3.3 V,,Onboard only,SPI flash,L10_IOR34B_FLASH_SPI_CLK,,Connected to SPI flash U9 via series/stub resistors.
+L11,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+L12,IOT32B,1,3.3 V*,152,Edge only,Edge only,LVDS_IOT32_N,LVDS_IOT32_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+L13,IOT38B,1,3.3 V*,74,Edge only,Edge only,LVDS_IOT38_N,LVDS_IOT38_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+L14,IOT34B,1,3.3 V*,46,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX2_N,LVDS_RX2_N,"Optional LVDS termination resistor R33, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+L15,IOT2A,0,3.3 V*,,Onboard only,SPI LCD,L15_IOT2A_LCD_SDA,,Connected to SPI LCD connector J3 or its backlight-control circuit. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+L16,IOT34A,1,3.3 V*,44,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX2_P,LVDS_RX2_P,"Optional LVDS termination resistor R33, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+M1,IOB30B/GCLKC_4,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+M2,IOB43A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ15,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+M3,IOB42A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ8,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+M4,VCCIO4,,,,Non-I/O,Power,+1V5,,"Bank 4 supply, 1.5 V as drawn; not an I/O."
+M5,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+M6,IOR44A,3,3.3 V,198,Edge only,Edge only,LVDS_IOR44_P,LVDS_IOR44_P,No other external SOM component shown on this I/O net.
+M7,IOR47A/RPLL2_T_fb,3,3.3 V,,Onboard only,microSD / SDIO,M7_IOR47A_SDIO_D1,,Connected to microSD socket J2 and associated resistors.
+M8,IOR36A/SO/D1,3,3.3 V,,Onboard only,microSD / SDIO,M8_IOR36A_SDIO_D0,,Connected to microSD socket J2 and associated resistors.
+M9,IOR34A/MCS_N/D5,3,3.3 V,,Onboard only,SPI flash,M9_IOR34A_FLASH_SPI_CS#,,Connected to SPI flash U9 via series/stub resistors.
+M10,IOR22A,2,3.3 V,,Onboard only,microSD / SDIO,M10_IOR22A_SDIO_D2,,Connected to microSD socket J2 and associated resistors.
+M11,IOR27B/GCLKC_2,2,3.3 V,11,Edge + onboard connection,UART header,M11_IOR27B_FPGA_TX,M11_IOR27B_FPGA_TXO,Shared with J1 JTAG/UART header through R46/R47 (33 Ω).
+M12,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+M13,VCCIO1,,,,Non-I/O,Power,VCCO0&1,,"Bank 1 supply, 3.3 V* as drawn; not an I/O."
+M14,IOT40A,1,3.3 V*,75,Edge only,Edge only,LVDS_IOT40_P,LVDS_IOT40_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+M15,IOT40B,1,3.3 V*,73,Edge only,Edge only,LVDS_IOT40_N,LVDS_IOT40_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+M16,IOR30A/MODE0,3,3.3 V,,Onboard only,Boot mode pull-down,M16_MODE0,,Boot mode strap; 4.7 kΩ pull-down to GND (R28/R29/R31).
+N1,IOB42B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+N2,IOB41A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ10,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+N3,IOB43B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+N4,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+N5,VCCIO3,,,,Non-I/O,Power,+3V3,,"Bank 3 supply, 3.3 V as drawn; not an I/O."
+N6,IOR51A,3,3.3 V,175,Edge only,Edge only,N6_IOR51A,N6_IOR51A,No other external SOM component shown on this I/O net.
+N7,IOR47B/RPLL2_C_fb,3,3.3 V,177,Edge only,Edge only,N7_IOR47B,N7_IOR47B,No other external SOM component shown on this I/O net.
+N8,IOR40A,3,3.3 V,191,Edge only,Edge only,LVDS_IOR40_P,LVDS_IOR40_P,No other external SOM component shown on this I/O net.
+N9,IOR36B/SSPI_CS_N/D0,3,3.3 V,181,Edge only,Edge only,N9_IOR36B,N9_IOR36B,No other external SOM component shown on this I/O net.
+N10,IOR27A/GCLKT_2,2,3.3 V,,Onboard only,microSD / SDIO,N10_IOR27A_SDIO_CLK,,Connected to microSD socket J2 and associated resistors.
+N11,IOR22B,2,3.3 V,,Onboard only,microSD / SDIO,N11_IOR22B_SDIO_D3,,Connected to microSD socket J2 and associated resistors.
+N12,VCCIO2,,,,Non-I/O,Power,+3V3,,"Bank 2 supply, 3.3 V as drawn; not an I/O."
+N13,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+N14,IOT52B,1,3.3 V*,42,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX3_N,LVDS_RX3_N,"Optional LVDS termination resistor R34, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+N15,IOT48A,1,3.3 V*,36,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX4_P,LVDS_RX4_P,"Optional LVDS termination resistor R35, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+N16,IOT52A,1,3.3 V*,40,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX3_P,LVDS_RX3_P,"Optional LVDS termination resistor R34, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+P1,IOB41B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+P2,IOB44B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+P3,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+P4,IOB45A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ12,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+P5,IOB50A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_CS0#,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+P6,IOR53A,3,3.3 V,29,Edge only,Edge only,LVDS_IOR53_P,LVDS_IOR53_P,No other external SOM component shown on this I/O net.
+P7,IOR49B,3,3.3 V,194,Edge only,Edge only,LVDS_IOR49_N,LVDS_IOR49_N,No other external SOM component shown on this I/O net.
+P8,IOR42A,3,3.3 V,41,Edge only,Edge only,LVDS_IOR42_P,LVDS_IOR42_P,No other external SOM component shown on this I/O net.
+P9,IOR38B/DOUT/WE_N,3,3.3 V,47,Edge only,Edge only,LVDS_IOR38_N,LVDS_IOR38_N,No other external SOM component shown on this I/O net.
+P10,IOR33A/MI/D7,3,3.3 V,,Onboard only,SPI flash,P10_IOR33A_FLASH_SPI_SO,,Connected to SPI flash U9 via series/stub resistors.
+P11,IOR24B,2,3.3 V,51,Edge only,Edge only,LVDS_IOR24_N,LVDS_IOR24_N,No other external SOM component shown on this I/O net.
+P12,IOR8A/RPLL1_T_fb,2,3.3 V,,Onboard only,SPI LCD,P12_IOR8A_LCD_BL#,,Connected to SPI LCD connector J3 or its backlight-control circuit.
+P13,IOR11B,2,3.3 V,65,Edge only,Edge only,LVDS_IOR11_N,LVDS_IOR11_N,No other external SOM component shown on this I/O net.
+P14,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+P15,IOT54A,1,3.3 V*,30,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX5_P,LVDS_RX5_P,"Optional LVDS termination resistor R36, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+P16,IOT48B,1,3.3 V*,34,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX4_N,LVDS_RX4_N,"Optional LVDS termination resistor R35, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+R1,IOB44A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_DQ14,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+R2,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+R3,IOB48A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_ODT0,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+R4,IOB52A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_RAS#,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+R5,IOB50B,4,1.5 V,,Unrouted,Unrouted (schematic NC),,,Explicit no-connect cross on U11A; not routed to the edge or elsewhere.
+R6,IOB54A,4,1.5 V,,Onboard only,DDR3 SDRAM,DDR3_CAS#,,"Connected to DDR3 SDRAM UD1, including associated series/termination components."
+R7,IOR49A,3,3.3 V,192,Edge only,Edge only,LVDS_IOR49_P,LVDS_IOR49_P,No other external SOM component shown on this I/O net.
+R8,IOR29B/GCLKC_3,3,3.3 V,35,Edge only,Edge only,LVDS_IOR29_N,LVDS_IOR29_N,No other external SOM component shown on this I/O net.
+R9,IOR35A/FASTRD_N/D3,3,3.3 V,183,Edge only,Edge only,R9_IOR35A_FASTRD#,R9_IOR35A_FASTRD#,No other external SOM component shown on this I/O net.
+R10,IOR33B/MO/D6,3,3.3 V,,Onboard only,SPI flash,R10_IOR33B_FLASH_SPI_SI,,Connected to SPI flash U9 via series/stub resistors.
+R11,IOR17A,2,3.3 V,57,Edge only,Edge only,LVDS_IOR17_P,LVDS_IOR17_P,No other external SOM component shown on this I/O net.
+R12,IOR11A,2,3.3 V,63,Edge only,Edge only,LVDS_IOR11_P,LVDS_IOR11_P,No other external SOM component shown on this I/O net.
+R13,IOR20A,2,3.3 V,67,Edge only,Edge only,LVDS_IOR20_P,LVDS_IOR20_P,No other external SOM component shown on this I/O net.
+R14,IOR7B/RPLL1_C_in,2,3.3 V,,Onboard only,microSD / SDIO,R14_IOR7B_SDIO_CMD,,Connected to microSD socket J2 and associated resistors.
+R15,VSS,,,,Non-I/O,Ground (VSS),GND,,Common board ground; not an individually routed edge I/O.
+R16,IOT54B,1,3.3 V*,28,Edge + optional NC termination,Optional LVDS termination (NC),LVDS_RX5_N,LVDS_RX5_N,"Optional LVDS termination resistor R36, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+T1,VCC,,,,Non-I/O,Power,+1V0,,Core supply rail; not an I/O.
+T2,IOB48B,4,1.5 V,163,Edge only,Edge only,T2_IOB48B_1V5,T2_IOB48B_1V5,No other external SOM component shown on this I/O net.
+T3,IOB52B,4,1.5 V,165,Edge only,Edge only,T3_IOB52B_1V5,T3_IOB52B_1V5,No other external SOM component shown on this I/O net.
+T4,IOB45B,4,1.5 V,169,Edge only,Edge only,T4_IOB45B_1V5,T4_IOB45B_1V5,No other external SOM component shown on this I/O net.
+T5,IOB54B,4,1.5 V,171,Edge only,Edge only,T5_IOB54B_1V5,T5_IOB54B_1V5,No other external SOM component shown on this I/O net.
+T6,IOR53B,3,3.3 V,27,Edge only,Edge only,LVDS_IOR53_N,LVDS_IOR53_N,No other external SOM component shown on this I/O net.
+T7,IOR29A/GCLKT_3,3,3.3 V,33,Edge only,Edge only,LVDS_IOR29_P,LVDS_IOR29_P,No other external SOM component shown on this I/O net.
+T8,IOR42B,3,3.3 V,39,Edge only,Edge only,LVDS_IOR42_N,LVDS_IOR42_N,No other external SOM component shown on this I/O net.
+T9,IOR38A/DIN/CLKHOLD_N,3,3.3 V,45,Edge only,Edge only,LVDS_IOR38_P,LVDS_IOR38_P,No other external SOM component shown on this I/O net.
+T10,IOR35B/SI/D2,3,3.3 V,15,Edge + onboard connection,Reset supervisor / test point,T10_IOR35B_FPGA_RST#,T10_IOR35B_FPGA_RST#,"Shared with reset supervisor U4, R1/C18, and test point TP1."
+T11,IOR24A,2,3.3 V,53,Edge only,Edge only,LVDS_IOR24_P,LVDS_IOR24_P,No other external SOM component shown on this I/O net.
+T12,IOR17B,2,3.3 V,59,Edge only,Edge only,LVDS_IOR17_N,LVDS_IOR17_N,No other external SOM component shown on this I/O net.
+T13,IOR8B/RPLL1_C_fb,2,3.3 V,1,Edge + onboard connection,UART header,T13_IOR8B_FPGA_RX,T13_IOR8B_FPGA_RXO,Shared with J1 JTAG/UART header through R46/R47 (33 Ω).
+T14,IOR20B,2,3.3 V,69,Edge only,Edge only,LVDS_IOR20_N,LVDS_IOR20_N,No other external SOM component shown on this I/O net.
+T15,IOR7A/RPLL1_T_in,2,3.3 V,81,Edge only,Edge only,T15_IOR7A_RPLL1_T_in,T15_IOR7A_RPLL1_T_in,No other external SOM component shown on this I/O net.
+T16,VCC,,,,Non-I/O,Power,+1V0,,Core supply rail; not an I/O.

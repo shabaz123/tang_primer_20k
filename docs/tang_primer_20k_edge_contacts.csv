@@ -1,0 +1,205 @@
+﻿SO-DIMM contact,Connection status,Edge net (# = active low),FPGA ball,FPGA pin name,I/O bank,Default VCCIO,Onboard purpose,FPGA net (# = active low),Notes
+1,Edge + onboard connection,T13_IOR8B_FPGA_RXO,T13,IOR8B/RPLL1_C_fb,2,3.3 V,UART header,T13_IOR8B_FPGA_RX,Shared with J1 JTAG/UART header through R46/R47 (33 Ω).
+2,Ground,GND,,,,,,,Common SOM ground.
+3,Ground,GND,,,,,,,Common SOM ground.
+4,Power / bank supply,+5V,,,,,,,"Board power rail, not I/O."
+5,Power / bank supply,+5V,,,,,,,"Board power rail, not I/O."
+6,Power / bank supply,+5V,,,,,,,"Board power rail, not I/O."
+7,Power / bank supply,+5V,,,,,,,"Board power rail, not I/O."
+8,Ground,GND,,,,,,,Common SOM ground.
+9,Ground,GND,,,,,,,Common SOM ground.
+10,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+11,Edge + onboard connection,M11_IOR27B_FPGA_TXO,M11,IOR27B/GCLKC_2,2,3.3 V,UART header,M11_IOR27B_FPGA_TX,Shared with J1 JTAG/UART header through R46/R47 (33 Ω).
+12,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+13,Ground,GND,,,,,,,Common SOM ground.
+14,Ground,GND,,,,,,,Common SOM ground.
+15,Edge + onboard connection,T10_IOR35B_FPGA_RST#,T10,IOR35B/SI/D2,3,3.3 V,Reset supervisor / test point,T10_IOR35B_FPGA_RST#,"Shared with reset supervisor U4, R1/C18, and test point TP1."
+16,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+17,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+18,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+19,Ground,GND,,,,,,,Common SOM ground.
+20,Ground,GND,,,,,,,Common SOM ground.
+21,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+22,Power / bank supply,+3V3,,,,,,,"Board power rail, not I/O."
+23,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+24,Power / bank supply,+3V3,,,,,,,"Board power rail, not I/O."
+25,Ground,GND,,,,,,,Common SOM ground.
+26,Ground,GND,,,,,,,Common SOM ground.
+27,Edge only,LVDS_IOR53_N,T6,IOR53B,3,3.3 V,Edge only,LVDS_IOR53_N,No other external SOM component shown on this I/O net.
+28,Edge + optional NC termination,LVDS_RX5_N,R16,IOT54B,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX5_N,"Optional LVDS termination resistor R36, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+29,Edge only,LVDS_IOR53_P,P6,IOR53A,3,3.3 V,Edge only,LVDS_IOR53_P,No other external SOM component shown on this I/O net.
+30,Edge + optional NC termination,LVDS_RX5_P,P15,IOT54A,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX5_P,"Optional LVDS termination resistor R36, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+31,Ground,GND,,,,,,,Common SOM ground.
+32,Ground,GND,,,,,,,Common SOM ground.
+33,Edge only,LVDS_IOR29_P,T7,IOR29A/GCLKT_3,3,3.3 V,Edge only,LVDS_IOR29_P,No other external SOM component shown on this I/O net.
+34,Edge + optional NC termination,LVDS_RX4_N,P16,IOT48B,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX4_N,"Optional LVDS termination resistor R35, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+35,Edge only,LVDS_IOR29_N,R8,IOR29B/GCLKC_3,3,3.3 V,Edge only,LVDS_IOR29_N,No other external SOM component shown on this I/O net.
+36,Edge + optional NC termination,LVDS_RX4_P,N15,IOT48A,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX4_P,"Optional LVDS termination resistor R35, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+37,Ground,GND,,,,,,,Common SOM ground.
+38,Ground,GND,,,,,,,Common SOM ground.
+39,Edge only,LVDS_IOR42_N,T8,IOR42B,3,3.3 V,Edge only,LVDS_IOR42_N,No other external SOM component shown on this I/O net.
+40,Edge + optional NC termination,LVDS_RX3_P,N16,IOT52A,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX3_P,"Optional LVDS termination resistor R34, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+41,Edge only,LVDS_IOR42_P,P8,IOR42A,3,3.3 V,Edge only,LVDS_IOR42_P,No other external SOM component shown on this I/O net.
+42,Edge + optional NC termination,LVDS_RX3_N,N14,IOT52B,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX3_N,"Optional LVDS termination resistor R34, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+43,Ground,GND,,,,,,,Common SOM ground.
+44,Edge + optional NC termination,LVDS_RX2_P,L16,IOT34A,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX2_P,"Optional LVDS termination resistor R33, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+45,Edge only,LVDS_IOR38_P,T9,IOR38A/DIN/CLKHOLD_N,3,3.3 V,Edge only,LVDS_IOR38_P,No other external SOM component shown on this I/O net.
+46,Edge + optional NC termination,LVDS_RX2_N,L14,IOT34B,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX2_N,"Optional LVDS termination resistor R33, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+47,Edge only,LVDS_IOR38_N,P9,IOR38B/DOUT/WE_N,3,3.3 V,Edge only,LVDS_IOR38_N,No other external SOM component shown on this I/O net.
+48,Ground,GND,,,,,,,Common SOM ground.
+49,Ground,GND,,,,,,,Common SOM ground.
+50,Edge + optional NC termination,LVDS_RX1_N,K15,IOT30B/GCLKC_1,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX1_N,"Optional LVDS termination resistor R32, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+51,Edge only,LVDS_IOR24_N,P11,IOR24B,2,3.3 V,Edge only,LVDS_IOR24_N,No other external SOM component shown on this I/O net.
+52,Edge + optional NC termination,LVDS_RX1_P,K14,IOT30A/GCLKT_1,1,3.3 V*,Optional LVDS termination (NC),LVDS_RX1_P,"Optional LVDS termination resistor R32, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+53,Edge only,LVDS_IOR24_P,T11,IOR24A,2,3.3 V,Edge only,LVDS_IOR24_P,No other external SOM component shown on this I/O net.
+54,Ground,GND,,,,,,,Common SOM ground.
+55,Ground,GND,,,,,,,Common SOM ground.
+56,Edge + optional NC termination,LVDS_TX5_N,K16,IOT24B,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX5_N,"Optional LVDS termination resistor R44, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+57,Edge only,LVDS_IOR17_P,R11,IOR17A,2,3.3 V,Edge only,LVDS_IOR17_P,No other external SOM component shown on this I/O net.
+58,Edge + optional NC termination,LVDS_TX5_P,J15,IOT24A,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX5_P,"Optional LVDS termination resistor R44, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+59,Edge only,LVDS_IOR17_N,T12,IOR17B,2,3.3 V,Edge only,LVDS_IOR17_N,No other external SOM component shown on this I/O net.
+60,Ground,GND,,,,,,,Common SOM ground.
+61,Ground,GND,,,,,,,Common SOM ground.
+62,Edge + optional NC termination,LVDS_TX4_N,H16,IOT20B,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX4_N,"Optional LVDS termination resistor R43, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+63,Edge only,LVDS_IOR11_P,R12,IOR11A,2,3.3 V,Edge only,LVDS_IOR11_P,No other external SOM component shown on this I/O net.
+64,Edge + optional NC termination,LVDS_TX4_P,H14,IOT20A,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX4_P,"Optional LVDS termination resistor R43, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+65,Edge only,LVDS_IOR11_N,P13,IOR11B,2,3.3 V,Edge only,LVDS_IOR11_N,No other external SOM component shown on this I/O net.
+66,Ground,GND,,,,,,,Common SOM ground.
+67,Edge only,LVDS_IOR20_P,R13,IOR20A,2,3.3 V,Edge only,LVDS_IOR20_P,No other external SOM component shown on this I/O net.
+68,Edge + optional NC termination,LVDS_TX3_P,G16,IOT16A,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX3_P,"Optional LVDS termination resistor R42, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+69,Edge only,LVDS_IOR20_N,T14,IOR20B,2,3.3 V,Edge only,LVDS_IOR20_N,No other external SOM component shown on this I/O net.
+70,Edge + optional NC termination,LVDS_TX3_N,H15,IOT16B,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX3_N,"Optional LVDS termination resistor R42, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+71,Ground,GND,,,,,,,Common SOM ground.
+72,Ground,GND,,,,,,,Common SOM ground.
+73,Edge only,LVDS_IOT40_N,M15,IOT40B,1,3.3 V*,Edge only,LVDS_IOT40_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+74,Edge only,LVDS_IOT38_N,L13,IOT38B,1,3.3 V*,Edge only,LVDS_IOT38_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+75,Edge only,LVDS_IOT40_P,M14,IOT40A,1,3.3 V*,Edge only,LVDS_IOT40_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+76,Edge only,LVDS_IOT38_P,K11,IOT38A,1,3.3 V*,Edge only,LVDS_IOT38_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+77,Edge only,LVDS_IOT8_P,F13,IOT8A,0,3.3 V*,Edge only,LVDS_IOT8_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+78,Edge only,LVDS_IOT36_N,K12,IOT36B,1,3.3 V*,Edge only,LVDS_IOT36_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+79,Edge only,LVDS_IOT8_N,G12,IOT8B,0,3.3 V*,Edge only,LVDS_IOT8_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+80,Edge only,LVDS_IOT36_P,K13,IOT36A,1,3.3 V*,Edge only,LVDS_IOT36_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+81,Edge only,T15_IOR7A_RPLL1_T_in,T15,IOR7A/RPLL1_T_in,2,3.3 V,Edge only,T15_IOR7A_RPLL1_T_in,No other external SOM component shown on this I/O net.
+82,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+83,Edge only,LVDS_IOT22_P,J16,IOT22A,0,3.3 V*,Edge only,LVDS_IOT22_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+84,Edge only,LVDS_IOT18_P,H13,IOT18A,0,3.3 V*,Edge only,LVDS_IOT18_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+85,Edge only,LVDS_IOT22_N,J14,IOT22B,0,3.3 V*,Edge only,LVDS_IOT22_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+86,Edge only,LVDS_IOT18_N,J12,IOT18B,0,3.3 V*,Edge only,LVDS_IOT18_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+87,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+88,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+89,Edge only,G14_IOT13B,G14,IOT13B,0,3.3 V*,Edge only,G14_IOT13B,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+90,Edge only,LVDS_IOT14_N,H12,IOT14B,0,3.3 V*,Edge only,LVDS_IOT14_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+91,Edge only,G15_IOT13A,G15,IOT13A,0,3.3 V*,Edge only,G15_IOT13A,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+92,Edge only,LVDS_IOT14_P,G11,IOT14A,0,3.3 V*,Edge only,LVDS_IOT14_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+93,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+94,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+95,Edge only,F14_IOT9A,F14,IOT9A,0,3.3 V*,Edge only,F14_IOT9A,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+96,Edge + onboard connection,B10_IOR31B_RECFG#,B10,IOR31B/RECONFIG_N,3,3.3 V,Configuration pull-up,B10_IOR31B_RECFG#,Configuration signal with 4.7 kΩ pull-up to +3.3 V (R37/R38/R39).
+97,Edge only,F16_IOT9B,F16,IOT9B,0,3.3 V*,Edge only,F16_IOT9B,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+98,Edge + onboard connection,A13_IOR32A_READY,A13,IOR32A/READY,3,3.3 V,Configuration pull-up,A13_IOR32A_READY,Configuration signal with 4.7 kΩ pull-up to +3.3 V (R37/R38/R39).
+99,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+100,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+101,Edge only,LVDS_IOT44_N,E15,IOT44B,1,3.3 V*,Edge only,LVDS_IOT44_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+102,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+103,Edge only,LVDS_IOT44_P,D14,IOT44A,1,3.3 V*,Edge only,LVDS_IOT44_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+104,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+105,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+106,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+107,Edge only,A15_IOL2B,A15,IOL2B,7,3.3 V*,Edge only,A15_IOL2B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+108,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+109,Edge only,B14_IOL2A,B14,IOL2A,7,3.3 V*,Edge only,B14_IOL2A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+110,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+111,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+112,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+113,Edge only,A14_IOL8B,A14,IOL8B/LPLL1_C_fb,7,3.3 V*,Edge only,A14_IOL8B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+114,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+115,Edge only,B13_IOL8A,B13,IOL8A/LPLL1_T_fb,7,3.3 V*,Edge only,B13_IOL8A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+116,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+117,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+118,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+119,Edge only,C12_IOL7A,C12,IOL7A/LPLL1_T_in,7,3.3 V*,Edge only,C12_IOL7A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+120,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+121,Edge only,B12_IOL7B,B12,IOL7B/LPLL1_C_in,7,3.3 V*,Edge only,B12_IOL7B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+122,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+123,Edge only,A12_IOL13B,A12,IOL13B,7,3.3 V*,Edge only,A12_IOL13B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+124,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+125,Edge only,C11_IOL15B,C11,IOL15B,7,3.3 V*,Edge only,C11_IOL15B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+126,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+127,Ground,GND,,,,,,,Common SOM ground.
+128,Ground,GND,,,,,,,Common SOM ground.
+129,Edge only,B11_IOL13A,B11,IOL13A,7,3.3 V*,Edge only,B11_IOL13A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+130,Edge + optional NC termination,LVDS_TX2_P,E16,IOT6A,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX2_P,"Optional LVDS termination resistor R41, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+131,Edge only,A11_IOL15A,A11,IOL15A,7,3.3 V*,Edge only,A11_IOL15A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+132,Edge + optional NC termination,LVDS_TX2_N,F15,IOT6B,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX2_N,"Optional LVDS termination resistor R41, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+133,Ground,GND,,,,,,,Common SOM ground.
+134,Ground,GND,,,,,,,Common SOM ground.
+135,Edge only,C10_IOR39A,C10,IOR39A/SCLK,3,3.3 V,Edge only,C10_IOR39A,No other external SOM component shown on this I/O net.
+136,Edge + onboard connection,C13_IOR32B_DONE#,C13,IOR32B/DONE,3,3.3 V,Configuration pull-up,C13_IOR32B_DONE#,Configuration signal with 4.7 kΩ pull-up to +3.3 V (R37/R38/R39).
+137,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+138,Ground,GND,,,,,,,Common SOM ground.
+139,Ground,GND,,,,,,,Common SOM ground.
+140,Edge + optional NC termination,LVDS_TX1_P,D16,IOT4A,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX1_P,"Optional LVDS termination resistor R40, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+141,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+142,Edge + optional NC termination,LVDS_TX1_N,E14,IOT4B,0,3.3 V*,Optional LVDS termination (NC),LVDS_TX1_N,"Optional LVDS termination resistor R40, marked NC; verify assembly. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage."
+143,Edge + onboard connection,B8_IOR25B_JTAG_TMS,B8,IOR25B/TMS,2,3.3 V,JTAG header,JTAG_TMS,Shared with J1 JTAG/UART header through RN1 (33 Ω).
+144,Ground,GND,,,,,,,Common SOM ground.
+145,Ground,GND,,,,,,,Common SOM ground.
+146,Edge only,C9_IOL27B,C9,IOL27B/GCLKC_7,7,3.3 V*,Edge only,C9_IOL27B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+147,Edge + onboard connection,C6_IOR25A_JTAG_TDO,C6,IOR25A/TDO,2,3.3 V,JTAG header,JTAG_TDO,Shared with J1 JTAG/UART header through RN1 (33 Ω).
+148,Edge only,A9_IOL27A,A9,IOL27A/GCLKT_7,7,3.3 V*,Edge only,A9_IOL27A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+149,Edge + onboard connection,A7_IOR26A_JTAG_TCK,A7,IOR26A/TCK,2,3.3 V,JTAG header,JTAG_TCK,Shared with J1 JTAG/UART header through RN1 (33 Ω). JTAG_TCK also has R45 (4.7 kΩ) to GND.
+150,Ground,GND,,,,,,,Common SOM ground.
+151,Ground,GND,,,,,,,Common SOM ground.
+152,Edge only,LVDS_IOT32_N,L12,IOT32B,1,3.3 V*,Edge only,LVDS_IOT32_N,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+153,Edge + onboard connection,A6_IOR26B_JTAG_TDI,A6,IOR26B/TDI,2,3.3 V,JTAG header,JTAG_TDI,Shared with J1 JTAG/UART header through RN1 (33 Ω).
+154,Edge only,LVDS_IOT32_P,J11,IOT32A,1,3.3 V*,Edge only,LVDS_IOT32_P,No other external SOM component shown on this I/O net. Banks 0/1 share VCCIO; see schematic R5 before applying an alternate voltage.
+155,Ground,GND,,,,,,,Common SOM ground.
+156,Ground,GND,,,,,,,Common SOM ground.
+157,Edge only,C7_IOL40B_1V5,C7,IOL40B,6,1.5 V,Edge only,C7_IOL40B_1V5,No other external SOM component shown on this I/O net.
+158,Edge only,E9_IOL38B_1V5,E9,IOL38B,6,1.5 V,Edge only,E9_IOL38B_1V5,No other external SOM component shown on this I/O net.
+159,Edge only,D7_IOL53B_1V5,D7,IOL53B,6,1.5 V,Edge only,D7_IOL53B_1V5,No other external SOM component shown on this I/O net.
+160,Edge only,E8_IOL45B_1V5,E8,IOL45B/LPLL2_C_in,6,1.5 V,Edge only,E8_IOL45B_1V5,No other external SOM component shown on this I/O net.
+161,Ground,GND,,,,,,,Common SOM ground.
+162,Ground,GND,,,,,,,Common SOM ground.
+163,Edge only,T2_IOB48B_1V5,T2,IOB48B,4,1.5 V,Edge only,T2_IOB48B_1V5,No other external SOM component shown on this I/O net.
+164,Power / bank supply,F_VCCO0&1,,,,,,,Optional bank supply; see schematic R5/R9 before applying an alternate voltage.
+165,Edge only,T3_IOB52B_1V5,T3,IOB52B,4,1.5 V,Edge only,T3_IOB52B_1V5,No other external SOM component shown on this I/O net.
+166,Power / bank supply,F_VCCO0&1,,,,,,,Optional bank supply; see schematic R5/R9 before applying an alternate voltage.
+167,Ground,GND,,,,,,,Common SOM ground.
+168,Ground,GND,,,,,,,Common SOM ground.
+169,Edge only,T4_IOB45B_1V5,T4,IOB45B,4,1.5 V,Edge only,T4_IOB45B_1V5,No other external SOM component shown on this I/O net.
+170,Power / bank supply,F_VCCO7,,,,,,,Optional bank supply; see schematic R5/R9 before applying an alternate voltage.
+171,Edge only,T5_IOB54B_1V5,T5,IOB54B,4,1.5 V,Edge only,T5_IOB54B_1V5,No other external SOM component shown on this I/O net.
+172,Ground,GND,,,,,,,Common SOM ground.
+173,Ground,GND,,,,,,,Common SOM ground.
+174,Power / bank supply,F_VCCO7,,,,,,,Optional bank supply; see schematic R5/R9 before applying an alternate voltage.
+175,Edge only,N6_IOR51A,N6,IOR51A,3,3.3 V,Edge only,N6_IOR51A,No other external SOM component shown on this I/O net.
+176,Edge only,F10_IOL11A,F10,IOL11A,7,3.3 V*,Edge only,F10_IOL11A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+177,Edge only,N7_IOR47B,N7,IOR47B/RPLL2_C_fb,3,3.3 V,Edge only,N7_IOR47B,No other external SOM component shown on this I/O net.
+178,Ground,GND,,,,,,,Common SOM ground.
+179,Ground,GND,,,,,,,Common SOM ground.
+180,Edge only,D11_IOL22A,D11,IOL22A,7,3.3 V*,Edge only,D11_IOL22A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+181,Edge only,N9_IOR36B,N9,IOR36B/SSPI_CS_N/D0,3,3.3 V,Edge only,N9_IOR36B,No other external SOM component shown on this I/O net.
+182,Edge only,D10_IOL17A,D10,IOL17A,7,3.3 V*,Edge only,D10_IOL17A,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+183,Edge only,R9_IOR35A_FASTRD#,R9,IOR35A/FASTRD_N/D3,3,3.3 V,Edge only,R9_IOR35A_FASTRD#,No other external SOM component shown on this I/O net.
+184,Ground,GND,,,,,,,Common SOM ground.
+185,Ground,GND,,,,,,,Common SOM ground.
+186,Edge only,E10_IOL17B,E10,IOL17B,7,3.3 V*,Edge only,E10_IOL17B,No other external SOM component shown on this I/O net. Bank 7 VCCIO is selectable; see schematic R9 before applying an alternate voltage.
+187,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+188,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+189,Ground,GND,,,,,,,Common SOM ground.
+190,Ground,GND,,,,,,,Common SOM ground.
+191,Edge only,LVDS_IOR40_P,N8,IOR40A,3,3.3 V,Edge only,LVDS_IOR40_P,No other external SOM component shown on this I/O net.
+192,Edge only,LVDS_IOR49_P,R7,IOR49A,3,3.3 V,Edge only,LVDS_IOR49_P,No other external SOM component shown on this I/O net.
+193,Edge only,LVDS_IOR40_N,L9,IOR40B,3,3.3 V,Edge only,LVDS_IOR40_N,No other external SOM component shown on this I/O net.
+194,Edge only,LVDS_IOR49_N,P7,IOR49B,3,3.3 V,Edge only,LVDS_IOR49_N,No other external SOM component shown on this I/O net.
+195,Ground,GND,,,,,,,Common SOM ground.
+196,Ground,GND,,,,,,,Common SOM ground.
+197,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+198,Edge only,LVDS_IOR44_P,M6,IOR44A,3,3.3 V,Edge only,LVDS_IOR44_P,No other external SOM component shown on this I/O net.
+199,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+200,Edge only,LVDS_IOR44_N,L8,IOR44B,3,3.3 V,Edge only,LVDS_IOR44_N,No other external SOM component shown on this I/O net.
+201,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+202,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+203,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
+204,Unconnected (NC),,,,,,,,Explicit NC cross on CARD1A/B.
